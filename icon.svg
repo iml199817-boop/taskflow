@@ -1,0 +1,47 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="55%" stop-color="#7058e8"/>
+      <stop offset="100%" stop-color="#4934b5"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eeeaff"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="410" cy="105" r="75" fill="#ffffff" opacity=".09"/>
+  <circle cx="95" cy="410" r="90" fill="#ffffff" opacity=".07"/>
+
+  <rect x="112" y="120" width="300" height="300" rx="54"
+        fill="#24176f" opacity=".22" filter="url(#shadow)"/>
+
+  <rect x="105" y="95" width="302" height="322" rx="52"
+        fill="url(#card)"/>
+
+  <rect x="145" y="145" width="220" height="18" rx="9" fill="#d8d0fa"/>
+  <rect x="145" y="188" width="125" height="13" rx="6.5" fill="#e5e0fa"/>
+
+  <circle cx="170" cy="263" r="23" fill="#ddd5ff"/>
+  <path d="M158 263 L168 273 L184 253"
+        fill="none" stroke="#7259df" stroke-width="8"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="210" y="254" width="142" height="15" rx="7.5" fill="#c9c0f5"/>
+
+  <circle cx="170" cy="333" r="23" fill="#ddd5ff"/>
+  <path d="M158 333 L168 343 L184 323"
+        fill="none" stroke="#7259df" stroke-width="8"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="210" y="324" width="112" height="15" rx="7.5" fill="#c9c0f5"/>
+
+  <circle cx="390" cy="105" r="13" fill="#f5d0fe"/>
+  <circle cx="90" cy="315" r="10" fill="#ffffff" opacity=".8"/>
+</svg>

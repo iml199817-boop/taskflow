@@ -1,0 +1,19 @@
+{
+  "name": "TaskFlow",
+  "short_name": "TaskFlow",
+  "description": "مدیریت کارهای روزانه",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ff",
+  "theme_color": "#635bdb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./taskflow-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "scope": "./"
+}
